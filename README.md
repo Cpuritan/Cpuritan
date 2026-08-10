@@ -2,13 +2,13 @@
 
 # Q.Bao
 
-<img src="assets/motto.svg" alt="motto" width="420" />
+<img src="assets/motto.svg" alt="motto" width="300" />
 
 </div>
 
 <p align="center">
-  <img src="assets/go.svg" alt="Go" width="170" />
-  <img src="assets/landscape.svg" alt="Ink Landscape" width="480" />
+  <img src="assets/go.svg" alt="Go" width="150" />
+  <img src="assets/landscape.svg" alt="Ink Landscape" width="440" />
   <img src="assets/dipper.svg" alt="Big Dipper" width="150" />
 </p>
 
@@ -32,10 +32,10 @@ I am **Q.Bao** (Cpuritan), a cultivator forever exploring uncertainty.
 ## ○ Contact
 
 <p>
-  <a href="https://cpuritan.cn"><img src="https://img.shields.io/badge/Website-cpuritan.cn-1F3864?style=flat-square" alt="Website" /></a>
-  <a href="mailto:bqf_cpuritan@163.com"><img src="https://img.shields.io/badge/Email-bqf_cpuritan%40163.com-A67C00?style=flat-square" alt="Email" /></a>
-  <a href="https://github.com/Cpuritan"><img src="https://img.shields.io/badge/GitHub-Cpuritan-24292F?style=flat-square" alt="GitHub" /></a>
-  <a href="https://orcid.org/0009-0007-9880-8989"><img src="https://img.shields.io/badge/ORCID-0009--0007--9880--8989-A6CE39?style=flat-square" alt="ORCID" /></a>
+  <a href="https://cpuritan.cn"><img src="https://img.shields.io/badge/Website-cpuritan.cn-1F3864?style=flat-square" alt="Website" height="14" /></a>
+  <a href="mailto:bqf_cpuritan@163.com"><img src="https://img.shields.io/badge/Email-bqf_cpuritan%40163.com-A67C00?style=flat-square" alt="Email" height="14" /></a>
+  <a href="https://github.com/Cpuritan"><img src="https://img.shields.io/badge/GitHub-Cpuritan-24292F?style=flat-square" alt="GitHub" height="14" /></a>
+  <a href="https://orcid.org/0009-0007-9880-8989"><img src="https://img.shields.io/badge/ORCID-0009--0007--9880--8989-A6CE39?style=flat-square" alt="ORCID" height="14" /></a>
 </p>
 
 ## ● GitHub Activity
