@@ -2,15 +2,14 @@
 
 # Q.Bao
 
-<!-- ✒️ Typing animation: edit "lines" to change the rotating text, "color" for the text color -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3200&pause=1400&color=1F3864&center=true&vCenter=true&width=580&lines=了悟本来;虚室生白;葆光守静;明心见性;Focusing." alt="motto" />
+<img src="assets/motto.svg" alt="motto" width="420" />
 
 </div>
 
 <p align="center">
-  <img src="assets/go.svg" alt="Go" width="200" />
-  <img src="assets/landscape.svg" alt="Ink Landscape" width="200" />
-  <img src="assets/dipper.svg" alt="Big Dipper" width="200" />
+  <img src="assets/go.svg" alt="Go" width="170" />
+  <img src="assets/landscape.svg" alt="Ink Landscape" width="400" />
+  <img src="assets/dipper.svg" alt="Big Dipper" width="170" />
 </p>
 
 ---
