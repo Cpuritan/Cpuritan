@@ -29,7 +29,7 @@ I am **Q.Bao** (Cpuritan), a cultivator forever exploring uncertainty.
   <img src="https://img.shields.io/badge/Stargazing-A67C00?style=flat-square" alt="Stargazing" height="14" />
 </p>
 
-## ○ Contact
+## ● Contact
 
 <p>
   <a href="https://cpuritan.cn"><img src="https://img.shields.io/badge/Website-cpuritan.cn-1F3864?style=flat-square" alt="Website" height="14" /></a>
@@ -38,27 +38,5 @@ I am **Q.Bao** (Cpuritan), a cultivator forever exploring uncertainty.
   <a href="https://orcid.org/0009-0007-9880-8989"><img src="https://img.shields.io/badge/ORCID-0009--0007--9880--8989-A6CE39?style=flat-square" alt="ORCID" height="14" /></a>
 </p>
 
-## ● GitHub Activity
-
-<!-- 📈 Activity graph in the dark board palette, echoing the Go board above -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Cpuritan&bg_color=0E1626&color=8FA0B8&line=8FA0B8&point=A67C00&area=true&area_color=1A2740&hide_border=true&hide_title=true" alt="GitHub Activity" />
-</p>
-
-<!--
-📊 Classic stats cards (github-readme-stats):
-The service is currently paused (HTTP 503); uncomment the block below once it is back:
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Cpuritan&show_icons=true&count_private=true&hide_rank=true&theme=prussian&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cpuritan&layout=compact&theme=prussian&hide_border=true" alt="Top Languages" />
-</p>
--->
 
 ---
-
-<p align="center">
-  <sub>Mentor: Squidward 🐙 · Apprentice: SpongeBob 🍍</sub>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=Cpuritan&color=1F3864&style=flat-square" alt="visitors" />
-</p>
