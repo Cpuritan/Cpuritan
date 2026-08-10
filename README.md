@@ -8,8 +8,8 @@
 
 <p align="center">
   <img src="assets/go.svg" alt="Go" width="170" />
-  <img src="assets/landscape.svg" alt="Ink Landscape" width="400" />
-  <img src="assets/dipper.svg" alt="Big Dipper" width="170" />
+  <img src="assets/landscape.svg" alt="Ink Landscape" width="480" />
+  <img src="assets/dipper.svg" alt="Big Dipper" width="150" />
 </p>
 
 ---
