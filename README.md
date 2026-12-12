@@ -1,7 +1,5 @@
 <div align="center">
 
-# Q.Bao
-
 <img src="assets/motto.svg" alt="motto" width="300" />
 
 </div>
