@@ -14,7 +14,7 @@
 
 ## ● About
 
-I am **Q.Bao** (Cpuritan), a cultivator forever exploring uncertainty.
+I am **Q.Bao** , a cultivator forever exploring uncertainty.
 
 ## ● Interests
 
